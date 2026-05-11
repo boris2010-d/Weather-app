@@ -1,0 +1,127 @@
+
+/* 1) Reset + фон с лек градиент          */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: linear-gradient(135deg, #74b9ff, #a29bfe);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* 2) Glass-effect контейнер              */
+
+.app {
+    width: 100%;
+    max-width: 420px;
+    padding: 25px;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.25);
+    backdrop-filter: blur(12px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+    color: #fff;
+    animation: fadeIn 0.6s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+
+/* 3) Заглавие                            */
+
+.app-title {
+    text-align: center;
+    font-size: 30px;
+    font-weight: 600;
+    margin-bottom: 25px;
+}
+
+
+/* 4) Търсачка (input + button)           */
+
+.search {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.search input {
+    flex: 1;
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    font-size: 16px;
+    background: rgba(255, 255, 255, 0.7);
+    transition: 0.2s;
+}
+
+.search input:focus {
+    background: rgba(255, 255, 255, 0.9);
+}
+
+.search button {
+    padding: 12px 18px;
+    border: none;
+    border-radius: 10px;
+    background: #0984e3;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+.search button:hover {
+    background: #74b9ff;
+    transform: scale(1.05);
+}
+
+
+/* 5) Грешки                              */
+
+.error {
+    color: #ff7675;
+    font-size: 15px;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+
+/* 6) Weather box                         */
+
+.weather {
+    text-align: center;
+    margin-top: 20px;
+    animation: fadeIn 0.5s ease;
+}
+
+.weather h2 {
+    font-size: 26px;
+    margin-bottom: 10px;
+}
+
+.weather p {
+    font-size: 20px;
+    margin: 6px 0;
+}
+
+.weather-main {
+    margin-bottom: 10px;
+}
+
+
+/* 7) Скрито по подразбиране  */ 
+
+.hidden {
+    display: none;
+}
